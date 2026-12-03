@@ -27,6 +27,6 @@ let funcionario2 = new Funcionario("Guilherme", "Free Lance", 2000, 10)
 
 funcionario1.aumentarSalario()
 funcionario2.aumentarSalario()
-
+funcionario1.cargo = "Lider"
 console.log(funcionario1.mostrarDados())
 console.log(funcionario2.mostrarDados())
