@@ -13,8 +13,7 @@ class Funcionario {
         if (this.salario > 2000) {
             this.salario = this.salario + (this.salario * 0.10)
 
-        }
-        if (this.salario <= 2000) {
+        }else{
             this.salario = this.salario + (this.salario * 0.15)
             
         }
